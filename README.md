@@ -4,7 +4,7 @@
 
 ## 🖼️ Vista Previa
 
-![Alt-payload](https://i.imgur.com/m8HByCg.png)
+![Alt-payload](https://i.imgur.com/Vi6K7Fi.png)
 
 ---
 
