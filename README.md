@@ -27,5 +27,6 @@ Herramienta versátil para NS2 Jailbreak que cubre diferentes funciones
 
 * **[CivSwitch](https://github.com/Gezine/CivSwitch)**
 * **[Civ Autoloader](https://github.com/SeanHeuc/Civ-Autoloader)**
-* **[CivSwitch-SerialBridge](https://github.com/jackspence7/CivSwitch-SerialBridge)**  
+* **[CivSwitch-SerialBridge](https://github.com/jackspence7/CivSwitch-SerialBridge)**
+* **[KaiHEN](https://github.com/ouncebrew/kaihen)**
 
